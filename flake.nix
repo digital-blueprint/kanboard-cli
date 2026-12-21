@@ -32,7 +32,7 @@
               version = appVersion;
               src = ./.;
 
-              vendorHash = "sha256-YZW/4g8vJA2YY6xvzBApg5CDmTcZXcXFW3dLGw28hdk=";
+              vendorHash = "sha256-aC3j9YWq6V9H7tTEOJLWMWN9IUUSNc20WJ+6JRclTlU=";
 
               ldflags = [
                 "-s"
